@@ -1,0 +1,13 @@
+{
+  "name": "aurora-lite",
+  "owner": {
+    "name": "Jake Reategui"
+  },
+  "plugins": [
+    {
+      "name": "aurora-lite",
+      "source": "./",
+      "description": "Everyday Claude Code skills: /capture, /voice, /save-learnings."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "aurora-lite",
+  "description": "A minimal set of everyday Claude Code skills: /capture (quick note), /voice (draft in a consistent voice), and /save-learnings (extract session takeaways).",
+  "author": {
+    "name": "Jake Reategui"
+  },
+  "homepage": "https://github.com/nameuncommon/aurora-lite"
+}
